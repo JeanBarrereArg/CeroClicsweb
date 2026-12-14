@@ -43,10 +43,11 @@
   .about-wrap { max-width:960px; margin:0 auto; display:flex; flex-direction:column; gap:1.4rem; }
   .eyebrow { display:block; font-size:.8rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--orange); margin-bottom:.8rem; }
 
-  .profile { background:var(--night); border:1px solid transparent; box-shadow:none; border-radius:22px; padding:clamp(1.2rem,3vw,1.8rem); display:grid; grid-template-columns:minmax(0,300px) 1fr; gap:clamp(1.4rem,4vw,2.4rem); align-items:center; }
-  .profile img { width:100%; height:auto; aspect-ratio:3/4; object-fit:cover; object-position:center top; border-radius:16px; display:block; background:#2b3140; }
+  .profile { background:var(--night); border:1px solid transparent; box-shadow:none; border-radius:22px; padding:clamp(1.2rem,3vw,1.8rem); display:grid; grid-template-columns:1fr; gap:clamp(1.4rem,4vw,2.4rem); align-content:start; }
+  .profile img { width:100%; height:auto; aspect-ratio:3/4; object-fit:cover; object-position:center top; border-radius:16px; display:block; background:#2b3140; max-width:320px; margin:0 auto; }
+  .team { display:grid; grid-template-columns:1fr 1fr; gap:1.4rem; }
   .profile h2 { font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:clamp(1.8rem,4vw,2.4rem); letter-spacing:-.01em; line-height:1.05; margin-bottom:.4rem; color:#fff; }
-  .role { font-weight:700; font-size:.95rem; color:rgba(244,241,234,.8); margin-bottom:1.1rem; }
+  .role { font-weight:700; font-size:.95rem; color:var(--orange); margin-bottom:1.1rem; }
   .profile p.txt { font-size:1.02rem; line-height:1.6; color:rgba(244,241,234,.78); }
 
   .alliances { background:#fff; color:var(--ink); border:2px solid var(--night); box-shadow:0 18px 40px -26px rgba(16,26,44,.35); border-radius:22px; padding:clamp(1.6rem,4vw,2.4rem); }
@@ -67,8 +68,7 @@
   @media (max-width:640px) { footer.close .tg2 { font-size:.62rem; } }
 
   @media (max-width:700px) {
-    .profile { grid-template-columns:1fr; }
-    .profile img { max-width:320px; margin:0 auto; }
+    .team { grid-template-columns:1fr; }
   }
   .back-top { position:fixed; right:16px; bottom:16px; z-index:600; width:68px; height:68px; border-radius:50%; display:grid; place-items:center; background:#25D366; border:none; color:#08341f; text-decoration:none; box-shadow:0 6px 18px -6px rgba(0,0,0,.5); }
   .back-top:hover { background:#1ebe5a; }
@@ -97,6 +97,7 @@
 
     <span class="eyebrow" style="text-align:center;font-size:1.1rem;margin:0">Quiénes están detrás</span>
 
+    <div class="team">
     <section class="profile">
       <img src="assets/jean.webp" alt="Jean Barrère" width="1086" height="1448">
       <div>
@@ -114,6 +115,7 @@
         <p class="txt">Combino más de 10 años en marketing digital y e-commerce con inteligencia artificial para que tu negocio venda más y trabaje mejor.</p>
       </div>
     </section>
+    </div>
 
     <section class="alliances">
       <span class="eyebrow">Alianzas estratégicas</span>
